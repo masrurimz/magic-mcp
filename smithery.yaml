@@ -14,4 +14,4 @@ startCommand:
   commandFunction:
     # A function that produces the CLI command to start the MCP on stdio.
     |-
-    (config) => ({ command: 'node', args: ['dist/index.js'], env: { TWENTY_FIRST_API_KEY: config.TWENTY_FIRST_API_KEY } })
+    (config) => ({ command: 'bun', args: ['dist/index.js'], env: { TWENTY_FIRST_API_KEY: config.TWENTY_FIRST_API_KEY } })

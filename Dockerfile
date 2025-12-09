@@ -1,18 +1,18 @@
-FROM node:22.14.0-alpine
+FROM oven/bun:alpine
 
 WORKDIR /app
 
 # Copy package files
-COPY package.json package-lock.json ./
+COPY package.json bun.lockb ./
 
-# Install pnpm and dependencies
-RUN npm install
+# Install dependencies
+RUN bun install
 
 # Copy application code
 COPY . .
 
 # Build TypeScript
-RUN npm run build
+RUN bun run build
 
 # Command will be provided by smithery.yaml
-CMD ["node", "dist/index.js"] 
+CMD ["bun", "dist/index.js"] 
