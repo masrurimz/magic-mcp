@@ -14,7 +14,7 @@ setupJsonConsole();
 
 const VERSION = "0.0.46";
 const server = new McpServer({
-	name: "magic",
+	name: "magic-21st",
 	version: VERSION,
 });
 
